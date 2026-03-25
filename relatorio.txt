@@ -1,0 +1,4 @@
+Caneta: R$15.0
+Caderno: R$60.0
+Borracha: R$15.0
+Régua: R$28.0

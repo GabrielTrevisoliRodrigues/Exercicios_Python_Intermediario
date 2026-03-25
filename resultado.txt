@@ -1,0 +1,3 @@
+Média: 7.40 
+Maior nota: 9.20 
+Menor nota: 5.50 
